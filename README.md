@@ -1,3 +1,3 @@
 # scanner_recycling
 
-A new Flutter project.
+Application that reads QR codes in Flutter, only for Android.
